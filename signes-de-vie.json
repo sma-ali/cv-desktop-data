@@ -1,13 +1,13 @@
 {
   "version": 2,
-  "measuredAt": "2026-12-04T23:00:00Z",
-  "lastActivityAt": "2026-12-04T00:00:00Z",
+  "measuredAt": "2026-12-05T23:00:00Z",
+  "lastActivityAt": "2026-12-05T00:00:00Z",
   "since": "2026-11-01T00:00:00Z",
   "activity": [
-    15,
     14,
     15,
     12,
+    10,
     10,
     10,
     10,
@@ -21,9 +21,9 @@
   ],
   "factory": {
     "channels": 9,
-    "videos": 400,
+    "videos": 390,
     "perDay": 11,
-    "views": 210000,
+    "views": 200000,
     "likes": 16000
   }
 }
